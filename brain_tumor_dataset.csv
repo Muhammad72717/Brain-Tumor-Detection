@@ -1,0 +1,5 @@
+image_name,label
+Y1.jpg,Tumor
+Y2.jpg,Tumor
+N1.jpg,No Tumor
+N2.jpg,No Tumor
